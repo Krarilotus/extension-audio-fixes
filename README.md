@@ -21,3 +21,9 @@ See the [store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensio
 See [startup](VALIDATION.md), [video](VALIDATION-R012.md) and
 [positional audio validation](VALIDATION-R011.md)
 for tested behavior and compatibility limits.
+
+## Vanilla and Recommended
+
+Two plugins in this repository form the Audio Fixes family in the launcher:
+`audio-fixes-recommended` (offered first) switches on all three fixes,
+`audio-fixes-vanilla` keeps everything off.

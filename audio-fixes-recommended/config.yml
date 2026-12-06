@@ -1,0 +1,16 @@
+meta:
+  version: 1.0.0
+config-sparse:
+  modules:
+    audio-fixes:
+      config:
+        startup-sfx-volume:
+          contents:
+            suggested-value: true
+        video-fx-volume:
+          contents:
+            suggested-value: true
+        positional-audio:
+          contents:
+            suggested-value: true
+  plugins: {}
